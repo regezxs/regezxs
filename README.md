@@ -1,25 +1,25 @@
 
 <!-- ====================================================== -->
-<!--           LETÍCIA REGES | SYSTEM VERSION 4.0           -->
+<!--           LETÍCIA REGES | SYSTEM VERSION 5.0           -->
 <!-- ====================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:120024,50:4C0677,100:8A05BE&text=LETÍCIA%20REGES&fontSize=50&fontColor=F5F5F7&fontAlignY=36&desc=DATA%20%7C%20SYSTEMS%20%7C%20TECHNOLOGY&descAlignY=57&descSize=17&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0D0D0D,50:7F1D1D,100:DC2626&text=LETÍCIA%20REGES&fontSize=50&fontColor=F5F5F7&fontAlignY=36&desc=IT%20OPERATIONS%20%7C%20DATA%20%7C%20SYSTEMS&descAlignY=57&descSize=17&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=A832E8&center=true&vCenter=true&width=850&lines=Inicializando+sistema+4.0...;An%C3%A1lise+de+Dados+%7C+Business+Intelligence;Desenvolvimento+de+Sistemas+%7C+APIs+REST;SQL+%7C+Python+%7C+Power+BI+%7C+FastAPI;Transformando+dados+em+decis%C3%B5es;Transformando+problemas+em+solu%C3%A7%C3%B5es;System+online.+Welcome+to+my+GitHub." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=EF4444&center=true&vCenter=true&width=850&lines=Inicializando+sistema+5.0...;An%C3%A1lise+de+Dados+%7C+Business+Intelligence;Desenvolvimento+de+Sistemas+%7C+APIs+REST;Linux+%7C+Docker+%7C+Prometheus+%7C+Grafana;Transformando+dados+em+decis%C3%B5es;Transformando+problemas+em+solu%C3%A7%C3%B5es;System+online.+Welcome+to+my+GitHub." alt="Typing SVG"/>
 
 <br>
 
-![Status](https://img.shields.io/badge/SYSTEM-ONLINE-8A05BE?style=for-the-badge)
-![Version](https://img.shields.io/badge/VERSION-4.0-8A05BE?style=for-the-badge)
-![Focus](https://img.shields.io/badge/FOCUS-DATA_%26_SYSTEMS-8A05BE?style=for-the-badge)
+![Status](https://img.shields.io/badge/SYSTEM-ONLINE-DC2626?style=for-the-badge)
+![Version](https://img.shields.io/badge/VERSION-5.0-DC2626?style=for-the-badge)
+![Focus](https://img.shields.io/badge/FOCUS-IT_OPERATIONS_%26_SYSTEMS-DC2626?style=for-the-badge)
 
 <a href="https://www.linkedin.com/in/let%C3%ADcia-valentim-reges/">
-<img src="https://img.shields.io/badge/LinkedIn-120024?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:leticiaregesvalentim@gmail.com">
-<img src="https://img.shields.io/badge/Email-120024?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
@@ -35,6 +35,7 @@ education: Análise e Desenvolvimento de Sistemas
 university: UNICID
 
 professional_focus:
+  - IT Operations & Infrastructure Monitoring
   - Data Analytics & Business Intelligence
   - Systems Analysis & Development
   - IT Support & Service Management
@@ -47,7 +48,7 @@ interests:
   - Data Engineering
 
 status: Available for opportunities
-system_version: 4.0
+system_version: 5.0
 ```
 
 ---
@@ -60,7 +61,7 @@ Minha trajetória conecta experiência profissional, análise de dados, desenvol
 
 Mais do que aprender linguagens de programação, busco compreender como a tecnologia pode melhorar processos, solucionar problemas operacionais e apoiar decisões de negócio.
 
-Atualmente, desenvolvo projetos que envolvem desde a modelagem de bancos de dados e construção de APIs até a análise de indicadores e criação de dashboards interativos.
+Atualmente, desenvolvo soluções que conectam monitoramento de infraestrutura, gestão de incidentes, APIs REST, bancos de dados e análise de indicadores. No OpsGuard, simulei falhas, investiguei limites de requisições de APIs e validei a recuperação de serviços em um ambiente Linux/WSL2.
 
 Minha experiência profissional no CREA-SP e na Icomon Tecnologia também contribuiu para desenvolver uma visão analítica, organização, comunicação com usuários e atenção à qualidade das informações.
 
@@ -70,12 +71,62 @@ Minha experiência profissional no CREA-SP e na Icomon Tecnologia também contri
 
 ## `03 > FEATURED.PROJECTS`
 
+### OpsGuard | IT Operations & Monitoring
+
+![Python](https://img.shields.io/badge/Python-7F1D1D?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-7F1D1D?style=flat-square&logo=docker&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-7F1D1D?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-7F1D1D?style=flat-square&logo=grafana&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7F1D1D?style=flat-square&logo=postgresql&logoColor=white)
+![CI](https://github.com/regezxs/ops-guard-it-monitoring/actions/workflows/ci.yml/badge.svg)
+
+Plataforma local de observabilidade e operações de TI que integra coleta de métricas, monitoramento de serviços HTTP, alertas, persistência de dados e gerenciamento de incidentes.
+
+| Entrega | Resultado |
+| :--- | ---: |
+| Painéis Grafana | 13 |
+| Regras de alerta | 10 |
+| Endpoints REST | 12 |
+| Tabelas PostgreSQL | 5 |
+| Canais Discord | 4 |
+| Testes unitários aprovados | 17/17 |
+
+- Monitoramento de CPU, memória e disco em Linux/WSL2.
+- Alertas por severidade via Alertmanager e Discord.
+- Registro automático de incidentes por webhook, reconhecimento e histórico de recuperação.
+- Tratamento de rate limits, cache, backoff e falhas de persistência.
+- Dashboard próprio integrado ao FastAPI e validação contínua com GitHub Actions.
+
+```mermaid
+flowchart LR
+    A[Python Collector] --> B[Prometheus]
+    A --> C[(PostgreSQL)]
+    B --> D[Grafana]
+    B --> E[Alertmanager]
+    E --> F[Discord]
+    E --> G[FastAPI]
+    G <--> C
+    G --> H[Operations Center]
+    classDef red fill:#7F1D1D,stroke:#EF4444,color:#fff;
+    class A,B,C,D,E,F,G,H red;
+```
+
+**Diferencial:** investigação de falhas reais de rate limit e simulações controladas de indisponibilidade do exporter e do PostgreSQL, com validação da recuperação. Projeto de laboratório, sem implantação em produção.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/regezxs/ops-guard-it-monitoring/main/images/frontend/dashboard-overview.png" width="95%" alt="OpsGuard Operations Center"/>
+</div>
+
+[![Repository](https://img.shields.io/badge/Explorar_projeto-DC2626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/regezxs/ops-guard-it-monitoring)
+
+---
+
 ### SmartDesk | IT Service Management
 
-![Python](https://img.shields.io/badge/Python-120024?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-120024?style=flat-square&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-120024?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-120024?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D0D0D?style=flat-square&logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-0D0D0D?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=white)
 
 Sistema de gerenciamento de chamados de TI desenvolvido para simular a operação de uma central de suporte técnico e gestão de serviços.
 
@@ -89,21 +140,21 @@ O projeto conecta banco de dados relacional, API REST e interface web, aplicando
 - Histórico de alterações e rastreabilidade.
 - Integração entre front-end, API e banco de dados.
 - Documentação e testes de endpoints com Swagger.
-- Controle de usuários e autenticação.
+- Controle de usuários e acesso à interface.
 - Registro de datas de atendimento e resolução.
 
 **Competências aplicadas:** desenvolvimento back-end, APIs REST, SQL, modelagem relacional, integração de sistemas, troubleshooting e ITSM.
 
-[![Repository](https://img.shields.io/badge/Explorar_projeto-8A05BE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/regezxs/smartdesk-it-service-management)
+[![Repository](https://img.shields.io/badge/Explorar_projeto-DC2626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/regezxs/smartdesk-it-service-management)
 
 ---
 
 ### Business Intelligence | Sales Analysis
 
-![Power BI](https://img.shields.io/badge/Power_BI-120024?style=flat-square&logo=powerbi&logoColor=white)
-![Python](https://img.shields.io/badge/Python-120024?style=flat-square&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-120024?style=flat-square&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-120024?style=flat-square&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-0D0D0D?style=flat-square&logo=powerbi&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-0D0D0D?style=flat-square&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-0D0D0D?style=flat-square&logo=pandas&logoColor=white)
 
 Projeto de Business Intelligence desenvolvido de ponta a ponta utilizando dados reais do e-commerce brasileiro disponibilizados pela Olist.
 
@@ -131,8 +182,8 @@ flowchart LR
     E --> F[Power BI]
     F --> G[Business Insights]
 
-    classDef purple fill:#4C0677,stroke:#A832E8,color:#fff;
-    class A,B,C,D,E,F,G purple;
+    classDef red fill:#7F1D1D,stroke:#EF4444,color:#fff;
+    class A,B,C,D,E,F,G red;
 ```
 
 **Principais entregas:**
@@ -151,16 +202,16 @@ flowchart LR
 
 </div>
 
-[![Repository](https://img.shields.io/badge/Explorar_projeto-8A05BE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/regezxs/business-intelligence-sales-analysis)
+[![Repository](https://img.shields.io/badge/Explorar_projeto-DC2626?style=for-the-badge&logo=github&logoColor=white)](https://github.com/regezxs/business-intelligence-sales-analysis)
 
 ---
 
 ### Odontologia Sasaki | Database & Web System
 
-![MySQL](https://img.shields.io/badge/MySQL-120024?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-120024?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-120024?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-120024?style=flat-square&logo=javascript&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-0D0D0D?style=flat-square&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-0D0D0D?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-0D0D0D?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=white)
 
 Projeto acadêmico voltado à organização e informatização dos processos de uma clínica odontológica.
 
@@ -216,7 +267,16 @@ Projeto de desenvolvimento web voltado à divulgação de iniciativas sociais e 
 
 ### Back-end, APIs e banco de dados
 
-<img src="https://skillicons.dev/icons?i=fastapi,mysql,postman&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=fastapi,mysql,postgres,postman&theme=dark"/>
+
+### Infraestrutura, observabilidade e integração contínua
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,prometheus,grafana,githubactions&theme=dark"/>
+
+![WSL2](https://img.shields.io/badge/WSL2-7F1D1D?style=for-the-badge)
+![Alertmanager](https://img.shields.io/badge/Alertmanager-7F1D1D?style=for-the-badge&logo=prometheus&logoColor=white)
+![Discord Webhooks](https://img.shields.io/badge/Discord_Webhooks-7F1D1D?style=for-the-badge&logo=discord&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-7F1D1D?style=for-the-badge&logo=docker&logoColor=white)
 
 ### Versionamento e ambientes de desenvolvimento
 
@@ -224,32 +284,32 @@ Projeto de desenvolvimento web voltado à divulgação de iniciativas sociais e 
 
 ### Dados e Business Intelligence
 
-![Power BI](https://img.shields.io/badge/Power_BI-120024?style=for-the-badge&logo=powerbi&logoColor=F2C811)
-![Excel](https://img.shields.io/badge/Excel-120024?style=for-the-badge&logo=microsoftexcel&logoColor=21A366)
-![Pandas](https://img.shields.io/badge/Pandas-120024?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-120024?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-120024?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-120024?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-120024?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-120024?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-0D0D0D?style=for-the-badge&logo=powerbi&logoColor=F2C811)
+![Excel](https://img.shields.io/badge/Excel-0D0D0D?style=for-the-badge&logo=microsoftexcel&logoColor=21A366)
+![Pandas](https://img.shields.io/badge/Pandas-0D0D0D?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0D0D0D?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0D0D0D?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-0D0D0D?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-0D0D0D?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-0D0D0D?style=for-the-badge)
 
 ### Frameworks e ferramentas complementares
 
-![Swagger](https://img.shields.io/badge/Swagger-120024?style=for-the-badge&logo=swagger&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-120024?style=for-the-badge&logo=pydantic&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-120024?style=for-the-badge)
-![Uvicorn](https://img.shields.io/badge/Uvicorn-120024?style=for-the-badge)
-![JSON](https://img.shields.io/badge/JSON-120024?style=for-the-badge&logo=json&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-0D0D0D?style=for-the-badge&logo=swagger&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-0D0D0D?style=for-the-badge&logo=pydantic&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0D0D0D?style=for-the-badge)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-0D0D0D?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-0D0D0D?style=for-the-badge&logo=json&logoColor=white)
 
 ### Design, documentação e modelagem
 
 <img src="https://skillicons.dev/icons?i=figma,md&theme=dark"/>
 
-![Canva](https://img.shields.io/badge/Canva-120024?style=for-the-badge&logo=canva&logoColor=white)
-![BRModelo](https://img.shields.io/badge/BRModelo-120024?style=for-the-badge)
-![UML](https://img.shields.io/badge/UML-120024?style=for-the-badge)
-![C4 Model](https://img.shields.io/badge/C4_Model-120024?style=for-the-badge)
-![Scrum](https://img.shields.io/badge/Scrum-120024?style=for-the-badge)
+![Canva](https://img.shields.io/badge/Canva-0D0D0D?style=for-the-badge&logo=canva&logoColor=white)
+![BRModelo](https://img.shields.io/badge/BRModelo-0D0D0D?style=for-the-badge)
+![UML](https://img.shields.io/badge/UML-0D0D0D?style=for-the-badge)
+![C4 Model](https://img.shields.io/badge/C4_Model-0D0D0D?style=for-the-badge)
+![Scrum](https://img.shields.io/badge/Scrum-0D0D0D?style=for-the-badge)
 
 </div>
 
@@ -261,12 +321,15 @@ Projeto de desenvolvimento web voltado à divulgação de iniciativas sociais e 
 | :--- | :--- |
 | Data Analytics | ETL, análise exploratória, qualidade de dados, estatística e indicadores |
 | Business Intelligence | Power BI, DAX, dashboards, KPIs e modelagem de dados |
-| Database | MySQL, SQL, JOINs, agregações, DDL, DML, transações e DER |
+| Database | PostgreSQL, MySQL, SQL, JOINs, agregações, DDL, DML, transações e DER |
 | Back-end | Python, FastAPI, Pydantic, APIs REST e integração com bancos de dados |
 | Front-end | HTML5, CSS3, JavaScript e integração com APIs |
-| API Integration | JSON, HTTP, status codes, Postman, Swagger e conceitos de webhooks |
+| API Integration | JSON, HTTP, status codes, Postman, Swagger webhooks, cache e backoff |
 | IT Support | Troubleshooting, registro de chamados, análise de ocorrências e documentação |
-| Infrastructure | Fundamentos de TCP/IP, DNS, DHCP, redes e Data Centers |
+| Infrastructure | Linux/WSL2, Docker Compose, TCP/IP, DNS, DHCP e fundamentos de redes |
+| Observability | Prometheus, PromQL, Grafana, métricas e alertas |
+| Incident Management | Alertmanager, webhooks, classificação de severidade, investigação e recuperação |
+| Continuous Integration | GitHub Actions, unittest, validação de código e configurações |
 | Cybersecurity | Segurança da informação, controle de acesso, proteção de credenciais e ISO 27001 |
 | Artificial Intelligence | IA generativa, agentes autônomos, automação e validação de resultados |
 | Software Engineering | Git, GitHub, requisitos, UML, C4 e documentação |
@@ -356,17 +419,17 @@ Utilizo inteligência artificial como ferramenta de apoio ao aprendizado e à pr
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=regezxs&show_icons=true&hide_border=true&bg_color=120024&title_color=C77DFF&icon_color=A832E8&text_color=F5F5F7&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=regezxs&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FCA5A5&icon_color=EF4444&text_color=F5F5F7&rank_icon=github"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=regezxs&layout=compact&hide_border=true&bg_color=120024&title_color=C77DFF&text_color=F5F5F7"/>
-
-<br>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=regezxs&hide_border=true&background=120024&ring=A832E8&fire=C77DFF&currStreakLabel=C77DFF&sideLabels=F5F5F7&dates=AD9DBD&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=regezxs&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FCA5A5&text_color=F5F5F7"/>
 
 <br>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=regezxs&bg_color=120024&color=C77DFF&line=A832E8&point=FFFFFF&area=true&hide_border=true"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=regezxs&hide_border=true&background=0D0D0D&ring=EF4444&fire=FCA5A5&currStreakLabel=FCA5A5&sideLabels=F5F5F7&dates=BCAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+
+<br>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=regezxs&bg_color=0D0D0D&color=FCA5A5&line=EF4444&point=FFFFFF&area=true&hide_border=true"/>
 
 </div>
 
@@ -382,11 +445,16 @@ Utilizo inteligência artificial como ferramenta de apoio ao aprendizado e à pr
 - [x] Construção e integração de APIs REST
 - [x] Desenvolvimento de sistema de chamados de TI
 - [x] Versionamento e documentação de projetos
-- [ ] Aprofundamento em testes automatizados
-- [ ] Docker e conteinerização
+- [x] Testes unitários automatizados
+- [ ] Aprofundamento em testes de integração
+- [x] Docker e conteinerização
+- [x] Monitoramento com Prometheus e Grafana
+- [x] Alertas e gestão de incidentes
+- [x] Persistência com PostgreSQL
 - [ ] Cloud Computing
 - [ ] Engenharia de Dados
-- [ ] CI/CD e GitHub Actions
+- [x] Integração contínua com GitHub Actions
+- [ ] Entrega e implantação contínuas (CD)
 - [ ] Automação com agentes de Inteligência Artificial
 
 ---
@@ -400,6 +468,8 @@ Estou em busca de oportunidades que me permitam aplicar meus conhecimentos técn
 - Análise de Dados
 - Business Intelligence
 - Análise de Sistemas
+- Operações de TI e Infraestrutura
+- Observabilidade e Monitoramento
 - Suporte Técnico N1/N2
 - Desenvolvimento de Software
 - Banco de Dados
@@ -415,20 +485,20 @@ Estou em busca de oportunidades que me permitam aplicar meus conhecimentos técn
 **Vamos conversar sobre tecnologia, dados, sistemas e novas oportunidades?**
 
 <a href="https://www.linkedin.com/in/let%C3%ADcia-valentim-reges/">
-<img src="https://img.shields.io/badge/LinkedIn-4C0677?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-7F1D1D?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:leticiaregesvalentim@gmail.com">
-<img src="https://img.shields.io/badge/Email-4C0677?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-7F1D1D?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/regezxs">
-<img src="https://img.shields.io/badge/GitHub-4C0677?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-7F1D1D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=regezxs&label=PROFILE+VIEWS&color=8A05BE&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=regezxs&label=PROFILE+VIEWS&color=DC2626&style=for-the-badge"/>
 
 </div>
 
@@ -454,8 +524,8 @@ Estou em busca de oportunidades que me permitam aplicar meus conhecimentos técn
 
 *"Faça o teu melhor na condição que você tem, enquanto você não tem condições melhores para fazer melhor ainda."*
 
-**Built with curiosity, coffee and code. 💜**
+**Built with curiosity, coffee and code. ❤️**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:120024,50:4C0677,100:8A05BE&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:0D0D0D,50:7F1D1D,100:DC2626&section=footer" width="100%"/>
 
 </div>
